@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiSPA || Add School Information</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #EEEDEB;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 17px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 1200px;
+            margin-bottom: 9px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #3C3633;
+        }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #3C3633;
+            font-size: 16px;
+        }
+        .main-container {
+            display: flex;
+            width: 100%;
+            max-width: 1150px;
+            background-color: #E0CCBE;
+            padding: 12px;
+            border-radius: 8px;
+            height: calc(100vh - 50px); /* Adjust height based on available viewport */
+        }
+        .sidebar {
+            flex: 1;
+            background-color: #E0CCBE;
+            padding: 15px;
+            border-right: 2px solid #3C3633;
+        }
+        .sidebar img {
+            width: 100px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .sidebar a {
+            color: #E8D8C4;
+            text-decoration: none;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .sidebar a img {
+            margin-right: 10px;
+        }
+
+        .container {
+            flex: 2.5;
+            background-color: #FFF8F3;
+            border-radius: 8px;
+            margin-left: 20px;
+            position: relative;
+            overflow-y: auto; /* Enable vertical scrolling */
+            padding-right: 15px; /* Optional: to accommodate scrollbar */
+            height: auto; /* Adjust height based on available viewport */
+        }
+
+        .container h1 {
+            flex: 2;
+            background-color: #FFF8F3;
+            padding: 5px;
+            border-radius: 8px;
+            margin-left: 17px;
+            margin-bottom: 2px;
+            position: relative;
+        }
+
+        .container label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #3C3633;
+        }
+
+
+        .school-profile button {
+            padding: 10px 20px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .container .checkbox-group {
+            margin-bottom: 20px;
+        }
+        .container .checkbox-group label {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .container .checkbox-group input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        .container button {
+            background-color: #6D2932;
+            color: #FFF;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .container button:hover {
+            background-color: #561C24;
+        }
+        .container .buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">HiSPA</div>
+        <nav>
+            <a href="/signup">New User</a>
+            <a href="/contact">Contact Us</a>
+            <a href="/about">About Us</a>
+            <a href="/feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <div class="sidebar">
+        <img src="file-w9js53QzPhyXLvSNhgJGJIoE" alt="Logo">
+        <a href="/profile"><img src="user-icon.png" alt="Profile Icon"> My Profile</a>
+        <a href="/notifications"><img src="bell-icon.png" alt="Notifications Icon"> Notifications</a>
+        <a href="/about"><img src="info-icon.png" alt="About Icon"> About App</a>
+    </div>
+
+    <div class="container">
+        <h1>Add School Information</h1>
+        <form id="schoolForm">
+            <label for="schoolName">Name of School:</label>
+            <input type="text" id="schoolName" name="schoolName" required>
+
+            <label for="sector">Sector:</label>
+            <input type="text" id="sector" name="sector" required>
+
+            <label for="description">School Description:</label>
+            <textarea id="description" name="description" rows="4" required></textarea>
+
+            <label for="history">History:</label>
+            <textarea id="history" name="history" rows="4" required></textarea>
+
+            <label for="stakes">Stakes:</label>
+            <input type="text" id="stakes" name="stakes" required>
+
+            <label for="location">Location:</label>
+            <input type="text" id="location" name="location" required>
+
+            <label for="schoolImage">Upload School Images:</label>
+            <input type="file" id="schoolImage" name="schoolImage" accept="image/*" multiple>
+
+            <label>Clubs and Societies:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="clubs" value="Drama Club">Drama Club</label>
+                <label><input type="checkbox" name="clubs" value="Debate Club">Debate Club</label>
+                <label><input type="checkbox" name="clubs" value="Research Club">Research Club</label>
+                <label><input type="checkbox" name="clubs" value="St Johns Ambulance">St Johns Ambulance</label>
+                <label><input type="checkbox" name="clubs" value="Science & Robotics">Science & Robotics</label>
+                <label><input type="checkbox" name="clubs" value="Chess Club">Chess Club</label>
+            </div>
+
+            <label>Sports:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="sports" value="Cricket">Cricket</label>
+                <label><input type="checkbox" name="sports" value="Football">Football</label>
+                <label><input type="checkbox" name="sports" value="Netball">Netball</label>
+                <label><input type="checkbox" name="sports" value="Hockey">Hockey</label>
+                <label><input type="checkbox" name="sports" value="Table Tennis">Table Tennis</label>
+                <label><input type="checkbox" name="sports" value="Basketball">Basketball</label>
+                <label><input type="checkbox" name="sports" value="Badminton">Badminton</label>
+            </div>
+
+            <label>Departments:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="departments" value="Humanities">Humanities</label>
+                <label><input type="checkbox" name="departments" value="Sciences">Sciences</label>
+                <label><input type="checkbox" name="departments" value="Languages">Languages</label>
+                <label><input type="checkbox" name="departments" value="Mathematics">Mathematics</label>
+                <label><input type="checkbox" name="departments" value="Arts">Arts</label>
+            </div>
+
+            <div class="buttons">
+                <button type="button">Cancel</button>
+                <button type="submit">Add School</button>
+            </div>
+        </form>
+    </div>
+
+
+    <script>
+        document.getElementById('schoolForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const schoolData = {};
+
+            formData.forEach((value, key) => {
+                if (!schoolData[key]) {
+                    schoolData[key] = [];
+                }
+                if (key === 'clubs' || key === 'sports' || key === 'departments') {
+                    schoolData[key].push(value);
+                } else {
+                    schoolData[key] = value;
+                }
+            });
+
+            console.log('School Data:', schoolData);
+            
+            // Here you would send the data to the server or use it to update your page dynamically.
+        });
+    </script>
+</body>
+</html>

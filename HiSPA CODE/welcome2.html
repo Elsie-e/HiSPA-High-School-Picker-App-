@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiSPA - Welcome</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #7B466A; /* Background color from the palette */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background-size: cover;
+        }
+        .container {
+            background-color: #d391b031; /* Using a color from the palette for an opaque container */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 95%;
+            height: 90%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .top-buttons {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        .top-buttons .button {
+            padding: 10px 20px;
+            background-color: #5D3C64; /* Muted Purple */
+            border: none;
+            border-radius: 4px;
+            color: #ffffff; /* Changed to white for better contrast */
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+        }
+        .top-buttons .button:hover {
+            background-color: #7B466A; /* Dusty Purple */
+        }
+        .main-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+        }
+        .image-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .image-container img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 8px;
+            mix-blend-mode: multiply;
+        }
+        .content-container {
+            flex: 2;
+            padding-left: 20px;
+            text-align: left;
+            color: #0C0420; /* Dark color for the text for better readability */
+        }
+        .content-container h1 {
+            margin-bottom: 20px;
+        }
+        .content-container p {
+            margin-bottom: 20px;
+        }
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            justify-content: flex-end; /* Align buttons to the right */
+        }
+        .button {
+            padding: 10px 20px; /* Adjusted padding for consistency */
+            border: none;
+            border-radius: 4px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+        }
+        .button:hover {
+            background-color: #5D3C64; /* Darker Blue */
+        }
+        .signup-link {
+            margin-top: 20px;
+            display: block;
+        }
+        .signup-link a {
+            color: #007BFF; /* Blue */
+            text-decoration: none;
+        }
+        .signup-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-buttons">
+            <a href="/login-student" class="button">Student Log In</a>
+            <a href="/login-admin" class="button">School Admin</a>
+            <a href="/contact" class="button">Contact Us</a>
+        </div>
+        <div class="main-content">
+            <div class="image-container">
+                <img src="animation3.png" alt="Animation">
+            </div>
+            <div class="content-container">
+                <h1>HiSPA</h1>
+                <p>Welcome to HiSPA, the High School Picker App for Kenya. Choose the best high school for your needs and get all the information you need to make the right decision.</p>
+                <div class="signup-link">
+                    <span>New to HiSPA? Create an account with us </span><a href="/signup">Here!!!!</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
